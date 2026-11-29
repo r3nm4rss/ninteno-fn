@@ -1,11 +1,3 @@
-"""
-ShadeNintendo v1.0.0 — Reconstructed source
-============================================
-Cracked by: @sup1s2d
-Binary:    ShadeNintendo.exe  (Nuitka onefile, Python 3.13, MSVC x86_64)
-SHA-256:   D5EA169E80D2C62B0F2AB6F627C9D9C04BB22185D17BE7B73CE0618633B8572E
-"""
-
 from __future__ import annotations
 
 import base64
